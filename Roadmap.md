@@ -1,4 +1,4 @@
-# DashServ Version & Feature Roadmap 
+# DashServ Roadmap 
 
 * V0.1.0 - DigitialOcean Support (Create, boot, halt, shutdown, destroy, ssh, todo lists)
 * V0.1.1 - Bugfixes and code cleanup
